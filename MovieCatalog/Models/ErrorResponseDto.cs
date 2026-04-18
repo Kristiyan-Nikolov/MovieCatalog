@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Text.Json.Serialization;
+using System.Threading.Tasks;
+
+namespace MovieCatalog.Models
+{
+    internal class ErrorResponseDto
+    {
+        [JsonPropertyName("errors")]
+        public Dictionary<string, string[]> Errors { get; set; }
+        [JsonPropertyName("title")]
+        public string Title { get; set; }
+    }
+}
